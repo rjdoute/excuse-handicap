@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-scorecard text-fairway-900 antialiased;
+  background-image:
+    radial-gradient(circle at 0% 0%, rgba(143, 190, 135, 0.18), transparent 50%),
+    radial-gradient(circle at 100% 100%, rgba(235, 217, 161, 0.4), transparent 55%);
+  background-attachment: fixed;
+}
+
+@layer components {
+  .card {
+    @apply rounded-2xl border border-fairway-200/70 bg-white/80 shadow-sm backdrop-blur;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center rounded-xl px-4 py-2.5 font-semibold transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-fairway-500 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .btn-primary {
+    @apply btn bg-fairway-600 text-white hover:bg-fairway-700 active:bg-fairway-800;
+  }
+
+  .btn-secondary {
+    @apply btn bg-sand-100 text-fairway-900 hover:bg-sand-200;
+  }
+
+  .btn-ghost {
+    @apply btn text-fairway-800 hover:bg-fairway-50;
+  }
+
+  .btn-danger {
+    @apply btn bg-bogey text-white hover:bg-red-700;
+  }
+
+  .pill {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-semibold;
+  }
+
+  .field-label {
+    @apply mb-1 block text-sm font-semibold text-fairway-800;
+  }
+
+  .field-input {
+    @apply w-full rounded-xl border border-fairway-200 bg-white px-3 py-2 text-fairway-900 shadow-inner placeholder:text-fairway-400 focus:border-fairway-500 focus:outline-none focus:ring-2 focus:ring-fairway-500/30;
+  }
+}

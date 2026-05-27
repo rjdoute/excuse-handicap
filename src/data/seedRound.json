@@ -1,0 +1,13 @@
+{
+  "course": "Three-Putt Hollow",
+  "holes": 18,
+  "actualScore": 92,
+  "missedPutts": [
+    { "hole": 3, "distanceFt": 8, "direction": "left", "excuse": "Spike mark dead on my line." },
+    { "hole": 7, "distanceFt": 12, "direction": "short", "excuse": "Wind picked up mid-stroke, I swear." },
+    { "hole": 9, "distanceFt": 3, "direction": "lip-out", "excuse": "Just yanked it. My fault." },
+    { "hole": 12, "distanceFt": 22, "direction": "long", "excuse": "Mower lines were misleading." },
+    { "hole": 15, "distanceFt": 5, "direction": "right", "excuse": "My partner blinked too loud." },
+    { "hole": 18, "distanceFt": 4, "direction": "left", "excuse": "Aeration holes everywhere, brutal." }
+  ]
+}
